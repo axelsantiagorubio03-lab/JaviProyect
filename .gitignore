@@ -1,0 +1,9 @@
+venv/
+DATOS/
+ENTRADA/
+TEMP_SPLITS/
+spark-warehouse/
+metastore_db/
+*.log
+*.gz
+__pycache__/
